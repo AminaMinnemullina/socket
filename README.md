@@ -1,0 +1,1 @@
+Стало: if (clientHandlers != this)
